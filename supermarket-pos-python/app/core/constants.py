@@ -1,0 +1,25 @@
+ROLE_ADMIN = "admin"
+ROLE_STAFF = "staff"
+
+PRODUCT_STATUS_ACTIVE = "active"
+PRODUCT_STATUS_INACTIVE = "inactive"
+
+CUSTOMER_STATUS_ACTIVE = "active"
+CUSTOMER_STATUS_INACTIVE = "inactive"
+
+PAYMENT_CASH = "cash"
+PAYMENT_BANK_TRANSFER = "bank_transfer"
+PAYMENT_CARD = "card"
+
+STOCK_IMPORT = "import"
+STOCK_EXPORT = "export"
+
+RANK_BRONZE = "bronze"
+RANK_SILVER = "silver"
+RANK_GOLD = "gold"
+RANK_DIAMOND = "diamond"
+
+POINT_AMOUNT_UNIT = 10000
+
+INVOICE_CODE_FORMAT = "HD%Y%m%d%H%M%S"
+APP_NAME = "MINI SUPERMARKET POS"
